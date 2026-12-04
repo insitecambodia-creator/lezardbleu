@@ -449,6 +449,10 @@ export const fr: Content = {
             name: 'Montage sur châssis',
             text: 'Toile peinte ou imprimée tendue sur un châssis, prête à accrocher ou à placer dans un cadre flottant.',
           },
+          {
+            name: 'Toiles vierges pour artistes',
+            text: 'Nous fabriquons sur commande des toiles vierges en pur coton (380 g/m²), en mélange coton-lin (480 g/m²) et en pur lin (480 g/m² ou 550 g/m², avec un grain moyen pour la version 550 g/m²). Comptez environ 6 jours de fabrication, selon le planning de l’atelier.',
+          },
         ],
       },
       {
