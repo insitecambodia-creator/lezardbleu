@@ -433,6 +433,10 @@ export const en: Content = {
             name: 'Canvas stretching',
             text: 'Painted or printed canvas stretched tight, ready to hang or to sit in a floating frame.',
           },
+          {
+            name: 'Blank canvases for artists',
+            text: 'We make blank canvases to order in 100% cotton (380 g/m²), a cotton–linen blend (480 g/m²) and 100% linen (480 g/m² or 550 g/m², with a medium grain on the 550 g/m² option). Production usually takes about 6 days, depending on the workshop’s schedule.',
+          },
         ],
       },
       {
