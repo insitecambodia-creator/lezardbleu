@@ -1483,6 +1483,33 @@ dialog.lightbox::backdrop {
 .options dd {
   margin: 0.25rem 0 0;
 }
+/* Artists of Cambodia: an A to Z list of names */
+.artists__count {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.artists__names {
+  column-width: 14rem;
+  column-gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.artists__names li {
+  break-inside: avoid;
+  padding-block: 0.25rem;
+  color: var(--blue);
+}
+.artists__note {
+  margin: 2.5rem 0 0;
+  font-size: 0.9rem;
+}
+.artists__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 /* Framing page: interactive exploded view of a frame */
 .anatomy__head {
   max-width: 40rem;

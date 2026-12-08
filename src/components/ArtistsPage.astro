@@ -1,0 +1,66 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import type { Locale } from '../config';
+import { getContent, localePath } from '../i18n';
+import { artists } from '../data/artists';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getContent(locale);
+const a = t.artistsPage;
+const page = 'artists/';
+
+const collator = new Intl.Collator('en', { sensitivity: 'base', ignorePunctuation: true });
+const entries = artists
+  .map((e) => (typeof e === 'string' ? { name: e.trim(), sort: e.trim() } : { name: e.name.trim(), sort: e.sort.trim() }))
+  .filter((e) => e.name);
+// the same name written twice is listed once
+const seen = new Set<string>();
+const unique = entries.filter((e) => (seen.has(e.name.toLowerCase()) ? false : (seen.add(e.name.toLowerCase()), true)));
+unique.sort((x, y) => collator.compare(x.sort, y.sort));
+
+---
+
+<Layout
+  locale={locale}
+  page={page}
+  title={a.metaTitle}
+  description={a.metaDescription}
+  breadcrumb={[{ name: a.crumb, path: page }]}
+>
+  <Header locale={locale} page={page} />
+  <main id="content">
+    <section class="section gallery-head" aria-labelledby="artists-title">
+      <div class="wrap gallery-head__inner" data-reveal>
+        <span class="rule" aria-hidden="true"></span>
+        <h1 class="page-title" id="artists-title">{a.title}</h1>
+        <p>{a.intro}</p>
+        <p class="artists__count">{a.count.replace('{n}', String(unique.length))}</p>
+      </div>
+    </section>
+
+    <section class="section section--warm artists" aria-label={a.title}>
+      <div class="wrap">
+        <ul class="artists__names">
+          {unique.map((e) => <li>{e.name}</li>)}
+        </ul>
+        <p class="artists__note">
+          {a.note} <a href={localePath(locale) + '#form'}>{a.contact}</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section press" aria-labelledby="artists-cta-title">
+      <div class="wrap press__inner" data-reveal>
+        <h2 id="artists-cta-title" class="print-final__title">{a.cta.title}</h2>
+        <p class="print-final__text">{a.cta.text}</p>
+        <div class="artists__cta">
+          <a class="btn" href={localePath(locale, 'framing-quote/')}>{a.cta.framing}</a>
+          <a class="btn btn--white" href={localePath(locale, 'printing-quote/')}>{a.cta.printing}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer locale={locale} />
+</Layout>
