@@ -345,8 +345,6 @@ export const fr: Content = {
     intro:
       'Une liste alphabétique des artistes originaires du Cambodge et des artistes qui y travaillent, cambodgiens et étrangers. Établie par Le Lézard Bleu, Phnom Penh.',
     count: '{n} artistes répertoriés',
-    jump: 'Aller à une lettre',
-    other: 'Autres',
     note: 'Cette liste n’est pas exhaustive et est mise à jour de temps en temps. Si vous souhaitez qu’un nom soit ajouté, corrigé ou retiré, veuillez',
     contact: 'nous contacter',
     cta: {

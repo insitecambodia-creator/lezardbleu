@@ -329,8 +329,6 @@ export const en: Content = {
     intro:
       'An alphabetical list of artists from Cambodia and of artists who work here, Cambodian and foreign. Compiled by Le Lézard Bleu, Phnom Penh.',
     count: '{n} artists listed',
-    jump: 'Jump to a letter',
-    other: 'Other',
     note: 'This list is not complete and is updated from time to time. If you would like a name added, corrected or removed, please',
     contact: 'contact us',
     cta: {

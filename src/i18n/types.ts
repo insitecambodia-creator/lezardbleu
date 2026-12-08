@@ -137,8 +137,6 @@ export interface Content {
     intro: string;
     /** shown with the number of names; {n} is replaced */
     count: string;
-    jump: string;
-    other: string;
     note: string;
     contact: string;
     cta: { title: string; text: string; framing: string; printing: string };

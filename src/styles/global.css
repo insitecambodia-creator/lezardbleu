@@ -1488,41 +1488,6 @@ dialog.lightbox::backdrop {
   font-size: 0.95rem;
   color: var(--text);
 }
-.artists__jump ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0 0 2rem;
-  padding: 0;
-  list-style: none;
-}
-.artists__jump a {
-  display: grid;
-  place-items: center;
-  min-width: 2.4rem;
-  height: 2.4rem;
-  padding-inline: 0.6rem;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--blue);
-  font-weight: 600;
-  text-decoration: none;
-}
-.artists__jump a:hover,
-.artists__jump a:focus-visible {
-  border-color: var(--orange);
-}
-.artists__group {
-  margin-bottom: 2rem;
-}
-.artists__letter {
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 2px solid var(--orange);
-  font-size: 1.6rem;
-  scroll-margin-top: 6rem;
-}
 .artists__names {
   column-width: 14rem;
   column-gap: 2rem;

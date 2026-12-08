@@ -20,18 +20,6 @@ const seen = new Set<string>();
 const unique = entries.filter((e) => (seen.has(e.name.toLowerCase()) ? false : (seen.add(e.name.toLowerCase()), true)));
 unique.sort((x, y) => collator.compare(x.sort, y.sort));
 
-const letterOf = (s: string) => {
-  const c = s.normalize('NFD').replace(/[̀-ͯ]/g, '').charAt(0).toUpperCase();
-  return /[A-Z]/.test(c) ? c : '#';
-};
-const groups = new Map<string, string[]>();
-for (const e of unique) {
-  const k = letterOf(e.sort);
-  groups.set(k, [...(groups.get(k) ?? []), e.name]);
-}
-// A to Z, then the names that do not start with a Latin letter
-const letters = [...groups.keys()].sort((x, y) => (x === '#' ? 1 : y === '#' ? -1 : x.localeCompare(y)));
-const label = (k: string) => (k === '#' ? a.other : k);
 ---
 
 <Layout
@@ -54,21 +42,9 @@ const label = (k: string) => (k === '#' ? a.other : k);
 
     <section class="section section--warm artists" aria-label={a.title}>
       <div class="wrap">
-        <nav class="artists__jump" aria-label={a.jump}>
-          <ul>
-            {letters.map((k) => <li><a href={`#letter-${k === '#' ? 'other' : k}`}>{label(k)}</a></li>)}
-          </ul>
-        </nav>
-        {
-          letters.map((k) => (
-            <div class="artists__group">
-              <h2 class="artists__letter" id={`letter-${k === '#' ? 'other' : k}`}>{label(k)}</h2>
-              <ul class="artists__names">
-                {groups.get(k)!.map((n) => <li>{n}</li>)}
-              </ul>
-            </div>
-          ))
-        }
+        <ul class="artists__names">
+          {unique.map((e) => <li>{e.name}</li>)}
+        </ul>
         <p class="artists__note">
           {a.note} <a href={localePath(locale) + '#form'}>{a.contact}</a>.
         </p>
