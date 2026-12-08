@@ -126,7 +126,7 @@ After sending, the visitor goes to the thank-you page. The data layer event is `
 `/artists/` (`/fr/artists/`) is an A to Z list of artists from or working in Cambodia: names only, no photos or links.
 The names are in `src/data/artists.ts` (one per line; the page sorts them A to Z in one plain list, merges duplicates and
 shows the count). Text is under `artistsPage` in `src/i18n/`. The footer links to the page only once the list has names.
-**Do not publish it empty.** It ends with a note inviting corrections or removals (links to the contact form) and a
+It ends with a note inviting corrections or removals (links to the contact form) and a
 prompt to artists for framing and printing quotes.
 
 ## Custom framing page

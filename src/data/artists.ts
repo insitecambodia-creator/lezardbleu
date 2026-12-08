@@ -11,5 +11,24 @@
 export type ArtistEntry = string | { name: string; sort: string };
 
 export const artists: ArtistEntry[] = [
-  // 'Vann Nath',
+  'Takakazu Yamada',
+  'Cyril Berthet',
+  'Luna Kol',
+  'Roma',
+  'Christian Develter',
+  'Andre Nadal',
+  'Chuon Ramya',
+  'Chhoeun Channy',
+  'Nou Sary',
+  'Chan Dany',
+  'Yim Maline',
+  'Chhim Sothy',
+  'Thun Dina',
+  'Svay Sareth',
+  'Stéphanie Henry-Seguin',
+  'Theo Vallier',
+  'Im Pesey',
+  'Chov Theanly',
+  'Thang Sothea',
+  'Nout Daro',
 ];
