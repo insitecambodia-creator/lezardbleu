@@ -31,4 +31,5 @@ export const artists: ArtistEntry[] = [
   'Chov Theanly',
   'Thang Sothea',
   'Nout Daro',
+  'Morrison Polkinghorne',
 ];
