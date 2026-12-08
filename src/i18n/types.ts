@@ -30,6 +30,7 @@ export interface Content {
     quote: string;
     printing: string;
     framing: string;
+    artists: string;
   };
   /** Temporary banner on the home page (see `notice` in src/config.ts for the dates) */
   notice: { title: string; text: string };
@@ -126,6 +127,21 @@ export interface Content {
     faq: { title: string; items: { q: string; a: string }[] };
     final: { title: string; text: string; cta: string };
     service: { name: string; type: string; description: string };
+  };
+  /** The list of artists from and in Cambodia (/artists/); the names themselves are in src/data/artists.ts */
+  artistsPage: {
+    metaTitle: string;
+    metaDescription: string;
+    crumb: string;
+    title: string;
+    intro: string;
+    /** shown with the number of names; {n} is replaced */
+    count: string;
+    jump: string;
+    other: string;
+    note: string;
+    contact: string;
+    cta: { title: string; text: string; framing: string; printing: string };
   };
   /** The custom framing page (/custom-framing/): the process and the options */
   framingPage: {

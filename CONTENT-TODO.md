@@ -30,6 +30,9 @@ Internal checklist, not published on the site.
       descriptions are ours (the drawing said "wood, aluminium or composite", we wrote "wood or metal" since composite is
       not confirmed). No prices, lead times, sizes or brand names are stated. Photo: the
       moulding wall from the gallery; replace with a better one if you have it. Not linked from the home page yet (footer and 404 only).
+- [ ] **Artists of Cambodia list** (`/artists/`, names in `src/data/artists.ts`): the page is built but the list is empty.
+      Add only accurate names you are comfortable publishing (spelling, and that the person is from or works in Cambodia);
+      remove a name on request. Check the English and French wording of the note and the artists' call to action.
 - [ ] **Fine art printing page** (`/fine-art-printing/`): written only from confirmed facts. Still to confirm, then add:
       exact paper references, weights and finishes per brand; who applies the varnish and does the canvas stretching;
       the real maximum and minimum print sizes; file requirements, turnaround, pricing and delivery. The "12-colour

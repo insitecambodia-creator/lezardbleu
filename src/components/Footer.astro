@@ -1,6 +1,7 @@
 ---
 import { site, type Locale } from '../config';
 import { getContent, localePath } from '../i18n';
+import { artists } from '../data/artists';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getContent(locale);
@@ -27,6 +28,7 @@ const social = [
       <a href={localePath(locale, 'fine-art-printing/')}>{t.ui.printing}</a><br />
       <a href={localePath(locale, 'framing-quote/')}>{t.ui.quote}</a><br />
       <a href={localePath(locale, 'gallery/')}>{t.ui.gallery}</a><br />
+      {artists.length > 0 && <><a href={localePath(locale, 'artists/')}>{t.ui.artists}</a><br /></>}
       <a href={site.phone.href}>{site.phone.display}</a>
     </div>
     <div>

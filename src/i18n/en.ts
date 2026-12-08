@@ -22,6 +22,7 @@ export const en: Content = {
     quote: 'Framing quote',
     printing: 'Fine art printing',
     framing: 'Custom framing',
+    artists: 'Artists of Cambodia',
   },
   notice: {
     title: 'Holiday closure',
@@ -317,6 +318,26 @@ export const en: Content = {
       type: 'Fine art paper printing and cotton canvas printing',
       description:
         'Professional fine art printing using an Epson SureColor SC-P9530 with 12-colour pigment inks, with a selection of Canson, Hahnemühle and Epson papers and heavyweight 380 g/m² matte cotton canvas. Custom framing is also available.',
+    },
+  },
+  artistsPage: {
+    metaTitle: 'Artists of Cambodia: An A to Z List | Le Lézard Bleu',
+    metaDescription:
+      'An alphabetical list of artists from Cambodia and artists who work in Cambodia, Cambodian and foreign, compiled by Le Lézard Bleu in Phnom Penh.',
+    crumb: 'Artists of Cambodia',
+    title: 'Artists of Cambodia',
+    intro:
+      'An alphabetical list of artists from Cambodia and of artists who work here, Cambodian and foreign. Compiled by Le Lézard Bleu, Phnom Penh.',
+    count: '{n} artists listed',
+    jump: 'Jump to a letter',
+    other: 'Other',
+    note: 'This list is not complete and is updated from time to time. If you would like a name added, corrected or removed, please',
+    contact: 'contact us',
+    cta: {
+      title: 'Are you an artist?',
+      text: 'We frame and print artists’ work in our workshop on Street 240. Visit the shop, or ask us for a quote.',
+      framing: 'Request a framing quote',
+      printing: 'Ask about fine art printing',
     },
   },
   framingPage: {

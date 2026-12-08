@@ -23,6 +23,7 @@ export const fr: Content = {
     quote: 'Devis d’encadrement',
     printing: 'Impression d’art',
     framing: 'Encadrement sur mesure',
+    artists: 'Artistes du Cambodge',
   },
   notice: {
     title: 'Fermeture de l’atelier',
@@ -333,6 +334,26 @@ export const fr: Content = {
       type: 'Impression d’art sur papier et sur toile de coton',
       description:
         'Impression d’art professionnelle avec une Epson SureColor SC-P9530 et des encres pigmentaires à 12 couleurs, sur une sélection de papiers Canson, Hahnemühle et Epson et sur toile de coton mate de 380 g/m². Encadrement sur mesure également disponible.',
+    },
+  },
+  artistsPage: {
+    metaTitle: 'Artistes du Cambodge : liste de A à Z | Le Lézard Bleu',
+    metaDescription:
+      'Une liste alphabétique des artistes originaires du Cambodge et des artistes qui y travaillent, cambodgiens et étrangers, établie par Le Lézard Bleu à Phnom Penh.',
+    crumb: 'Artistes du Cambodge',
+    title: 'Artistes du Cambodge',
+    intro:
+      'Une liste alphabétique des artistes originaires du Cambodge et des artistes qui y travaillent, cambodgiens et étrangers. Établie par Le Lézard Bleu, Phnom Penh.',
+    count: '{n} artistes répertoriés',
+    jump: 'Aller à une lettre',
+    other: 'Autres',
+    note: 'Cette liste n’est pas exhaustive et est mise à jour de temps en temps. Si vous souhaitez qu’un nom soit ajouté, corrigé ou retiré, veuillez',
+    contact: 'nous contacter',
+    cta: {
+      title: 'Vous êtes artiste ?',
+      text: 'Nous encadrons et imprimons le travail d’artistes dans notre atelier de la rue 240. Passez à la boutique, ou demandez-nous un devis.',
+      framing: 'Demander un devis d’encadrement',
+      printing: 'Se renseigner sur l’impression d’art',
     },
   },
   framingPage: {
