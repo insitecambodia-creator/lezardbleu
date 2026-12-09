@@ -103,7 +103,7 @@ const service = {
               ))
             }
           </ul>
-          <p>{p.paper.note}</p>
+          <p>{p.paper.options}</p>
         </div>
       </div>
     </section>
@@ -133,7 +133,20 @@ const service = {
       </div>
     </section>
 
-    <section class="section" aria-labelledby="frame-title">
+    <section class="section" aria-labelledby="mounting-title">
+      <div class="wrap print-grid">
+        <div data-reveal>
+          <span class="rule" aria-hidden="true"></span>
+          <h2 id="mounting-title">{p.mounting.title}</h2>
+        </div>
+        <div data-reveal style="--i: 1">
+          <p>{p.mounting.text}</p>
+          <div><a class="btn" href={localePath(locale, 'printing-quote/')}>{p.mounting.cta}</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm" aria-labelledby="frame-title">
       <div class="wrap print-grid">
         <div data-reveal>
           <span class="rule" aria-hidden="true"></span>
@@ -146,7 +159,7 @@ const service = {
       </div>
     </section>
 
-    <section class="section section--warm" aria-labelledby="faq-title">
+    <section class="section" aria-labelledby="faq-title">
       <div class="wrap faq" data-reveal>
         <span class="rule" aria-hidden="true"></span>
         <h2 id="faq-title">{p.faq.title}</h2>

@@ -268,7 +268,8 @@ export const en: Content = {
       ],
       brandsTitle: 'Our Fine Art Papers',
       brands: ['Canson', 'Hahnemühle', 'Epson'],
-      note: 'Tell us what you are printing and we will help you choose the right paper.',
+      options:
+        'Choose from lustre, glossy, baryta, smooth matte, textured and watercolour-style papers. Tell us about your image and where it will be displayed, and we’ll help you choose a finish.',
     },
     canvas: {
       title: 'Fine Art Canvas Printing',
@@ -281,6 +282,11 @@ export const en: Content = {
         'Our Epson SureColor SC-P9530 is a 44-inch-class wide-format printer (about 112 cm wide) with a 12-colour pigment ink set.',
         'Tell us the size you have in mind and we will confirm what we can print.',
       ],
+    },
+    mounting: {
+      title: 'Frameless Photo Mounting',
+      text: 'We can mount your photo print on Alu-Dibond, a rigid aluminium-composite panel that keeps the print flat for display without a frame. Send us the dimensions and quantity you have in mind, and we’ll confirm the options and prepare a quote.',
+      cta: 'Request a quote',
     },
     frame: {
       title: 'From Print to Frame',

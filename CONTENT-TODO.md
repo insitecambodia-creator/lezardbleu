@@ -42,6 +42,10 @@ Internal checklist, not published on the site.
       manufacturer image (it also shows the optional SpectroProofer unit): check Epson's terms for using it, and replace
       it with a photo of your own machine when you have one. FAQ answers (paper versus canvas, care) are general
       guidance: check them, and the French. Printing quote form (`/printing-quote/`): check the six questions.
+- [ ] **Paper options and Alu-Dibond mounting** on `/fine-art-printing/` (supplied by the workshop): the paper finishes
+      (lustre, glossy, baryta, smooth matte, textured, watercolour-style) and mounting of a paper print on Alu-Dibond are
+      published. Still to confirm before adding anything: MDF/PVC backing, protective front lamination, edge-to-edge
+      finishing, maximum dimensions and production quantities. Check the French ("contrecollage", "à grain aquarelle").
 - [ ] **Paper brand logos** (Canson, Hahnemühle, Epson) on `/fine-art-printing/` (`src/assets/brand/`, wired in
       `src/components/PrintingPage.astro`): confirm the brands' guidelines allow a reseller to show their logos, and
       that the shop is entitled to name them. Unmodified, shown small on white badges, no endorsement implied.
