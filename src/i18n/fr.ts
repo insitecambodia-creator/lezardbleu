@@ -284,7 +284,8 @@ export const fr: Content = {
       ],
       brandsTitle: 'Nos papiers d’art',
       brands: ['Canson', 'Hahnemühle', 'Epson'],
-      note: 'Dites-nous ce que vous imprimez et nous vous aiderons à choisir le bon papier.',
+      options:
+        'Nous proposons des papiers lustrés, brillants, barytés, mats lisses, texturés ou à grain aquarelle. Parlez-nous de votre image et du lieu où elle sera exposée, et nous vous aiderons à choisir le rendu.',
     },
     canvas: {
       title: 'Impression d’art sur toile',
@@ -297,6 +298,11 @@ export const fr: Content = {
         'Notre Epson SureColor SC-P9530 est une imprimante grand format de la classe des 44 pouces (environ 112 cm de large), avec un jeu d’encres pigmentaires à 12 couleurs.',
         'Dites-nous la taille envisagée et nous vous confirmerons ce que nous pouvons imprimer.',
       ],
+    },
+    mounting: {
+      title: 'Tirages photo sur Alu-Dibond, sans cadre',
+      text: 'Nous pouvons contrecoller votre tirage photo sur un panneau rigide en aluminium composite Alu-Dibond. Le panneau maintient le tirage bien à plat pour une présentation sans cadre. Indiquez-nous les dimensions et le nombre de tirages souhaités. Nous vous confirmerons les options et vous préparerons un devis.',
+      cta: 'Demander un devis',
     },
     frame: {
       title: 'De l’impression au cadre',

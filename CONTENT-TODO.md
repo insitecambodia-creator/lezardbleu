@@ -30,7 +30,7 @@ Internal checklist, not published on the site.
       descriptions are ours (the drawing said "wood, aluminium or composite", we wrote "wood or metal" since composite is
       not confirmed). No prices, lead times, sizes or brand names are stated. Photo: the
       moulding wall from the gallery; replace with a better one if you have it. Not linked from the home page yet (footer and 404 only).
-- [ ] **Artists of Cambodia list** (`/artists/`, names in `src/data/artists.ts`): 21 names so far, read from two screenshots the
+- [ ] **Artists of Cambodia list** (`/artists/`, names in `src/data/artists.ts`): 26 names so far, read from two screenshots the
       owner supplied. Check the spelling of each (accents, e.g. "Andre"), that each person is from or works in Cambodia, and add
       the rest. Remove a name on request. Names are sorted by the first word as written (family name first for Cambodian
       names, given name first for the others as written): use `{ name, sort }` to file a name elsewhere. Check the English and
@@ -42,6 +42,10 @@ Internal checklist, not published on the site.
       manufacturer image (it also shows the optional SpectroProofer unit): check Epson's terms for using it, and replace
       it with a photo of your own machine when you have one. FAQ answers (paper versus canvas, care) are general
       guidance: check them, and the French. Printing quote form (`/printing-quote/`): check the six questions.
+- [ ] **Paper options and Alu-Dibond mounting** on `/fine-art-printing/` (supplied by the workshop): the paper finishes
+      (lustre, glossy, baryta, smooth matte, textured, watercolour-style) and mounting of a paper print on Alu-Dibond are
+      published. Still to confirm before adding anything: MDF/PVC backing, protective front lamination, edge-to-edge
+      finishing, maximum dimensions and production quantities. Check the French ("contrecollage", "à grain aquarelle").
 - [ ] **Paper brand logos** (Canson, Hahnemühle, Epson) on `/fine-art-printing/` (`src/assets/brand/`, wired in
       `src/components/PrintingPage.astro`): confirm the brands' guidelines allow a reseller to show their logos, and
       that the shop is entitled to name them. Unmodified, shown small on white badges, no endorsement implied.

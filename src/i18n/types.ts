@@ -120,9 +120,11 @@ export interface Content {
     cta: string;
     imageAlt: string;
     imageCaption: string;
-    paper: { title: string; text: string[]; brandsTitle: string; brands: string[]; note: string };
+    paper: { title: string; text: string[]; brandsTitle: string; brands: string[]; options: string };
     canvas: { title: string; text: string; specs: string[] };
     printer: { title: string; text: string[] };
+    /** Frameless mounting of a paper print on Alu-Dibond; its button goes to the printing quote form */
+    mounting: { title: string; text: string; cta: string };
     frame: { title: string; text: string; link: string };
     faq: { title: string; items: { q: string; a: string }[] };
     final: { title: string; text: string; cta: string };

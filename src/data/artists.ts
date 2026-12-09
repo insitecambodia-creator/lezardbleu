@@ -32,4 +32,9 @@ export const artists: ArtistEntry[] = [
   'Thang Sothea',
   'Nout Daro',
   'Morrison Polkinghorne',
+  'Dina Chhan',
+  'Neak Sophal',
+  'Kim Hak',
+  'Lisa Mam',
+  'Stéphane Delaprée (Stef)',
 ];
